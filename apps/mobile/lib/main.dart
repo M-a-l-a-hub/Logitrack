@@ -121,7 +121,7 @@ class _ScanScreenState extends State<ScanScreen> {
     appBar:AppBar(title:const Text('Scanner un colis')),
     body:MobileScanner(onDetect:(capture) async {
       if(handled)return;
-      final code=capture.barcodes.firstOrNull?.rawValue;
+      final code=capture.barcodes.isNotEmpty ? capture.barcodes.first.rawValue : null;
       if(code==null||code.isEmpty)return;
       handled=true;await widget.onCode(code);
       if(mounted)Navigator.of(context).pop();
