@@ -5,3 +5,8 @@
 .error-banner button{border:0;background:transparent;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}
 .order-form select,.table-wrap select{border:1px solid #e3e8f0;border-radius:6px;background:#fff;padding:7px 9px;font:10px 'DM Sans';color:#344158}
 button:disabled{opacity:.55;cursor:not-allowed}
+
+.error-banner{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff0f0;border:1px solid #f4cccc;color:#a43f3f;padding:11px 14px;border-radius:8px;font-size:11px;margin:0 0 16px}
+.error-banner button{border:0;background:transparent;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}
+.table-wrap select{border:1px solid #e3e8f0;border-radius:6px;background:#fff;padding:7px 9px;font:10px 'DM Sans';color:#344158}
+button:disabled{opacity:.55;cursor:not-allowed}
